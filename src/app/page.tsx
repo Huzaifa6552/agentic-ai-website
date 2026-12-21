@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ProductGrid } from '@/components/catalogue/ProductGrid';
 import { PageContainer } from '@/components/layout/PageContainer';
@@ -6,6 +7,17 @@ import { getCatalogueProducts } from '@/db/repositories/catalogue';
 import { getStoreSettings } from '@/db/repositories/settings';
 
 export const dynamic = 'force-dynamic';
+export async function generateMetadata(): Promise<Metadata> {
+  const db = getDatabase();
+  const settings = getStoreSettings(db);
+
+  return {
+    title: {
+      absolute: `${settings.storeName} | Modern fashion, delivered`,
+    },
+    description: settings.heroBody,
+  };
+}
 
 export default function HomePage() {
   const db = getDatabase();
