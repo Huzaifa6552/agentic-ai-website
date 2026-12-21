@@ -27,13 +27,28 @@ export default function HomePage() {
     <>
       <section className="relative isolate flex min-h-[32rem] items-end overflow-hidden bg-[#292723] text-white md:min-h-[40rem]">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=2200&q=85" alt="Fashion shoppers carrying bags" className="absolute inset-0 -z-20 h-full w-full object-cover object-center" />
+                <img
+          src="/hero-fashion.jpg"
+          alt="Fashion shoppers carrying bags"
+          className="absolute inset-0 -z-20 h-full w-full object-cover object-center"
+        />
         <div className="absolute inset-0 -z-10 bg-gradient-to-r from-black/75 via-black/35 to-black/10" />
         <div className="mx-auto w-full max-w-page px-6 pb-12 pt-24 md:px-12 md:pb-20">
-          <p className="mb-4 text-xs font-semibold tracking-[0.25em] uppercase">The new season edit</p>
-          <h1 className="max-w-3xl font-display text-5xl leading-[0.95] text-white md:text-8xl">Style that moves with you.</h1>
-          <p className="mt-5 max-w-md text-base text-white/90">Discover the latest looks from {settings.storeName}.</p>
-          <Link href="/catalogue" className="mt-7 inline-flex min-h-12 items-center bg-white px-8 text-sm font-semibold text-black transition hover:bg-neutral-200">Shop the collection →</Link>
+          <p className="mb-4 text-xs font-semibold tracking-[0.25em] uppercase">
+            The new season edit
+          </p>
+          <h1 className="max-w-3xl font-display text-4xl leading-tight text-white sm:text-5xl md:text-8xl">
+            Style that moves with you.
+          </h1>
+          <p className="mt-5 max-w-md text-base text-white/90">
+            Discover the latest looks from {settings.storeName}.
+          </p>
+          <Link
+            href="/catalogue"
+            className="mt-6 inline-flex min-h-12 items-center bg-white px-6 text-sm font-semibold text-black hover:bg-neutral-200"
+          >
+            Shop the collection →
+          </Link>
         </div>
       </section>
       <PageContainer className="py-12 md:py-16">
