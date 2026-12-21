@@ -1,0 +1,16 @@
+node_modules/
+.next/
+out/
+dist/
+build/
+coverage/
+playwright-report/
+test-results/
+.lighthouseci/
+package-lock.json
+next-env.d.ts
+drizzle/
+data/
+# preserve contract-specified uppercase colour token values in @theme
+src/app/globals.css
+.env*

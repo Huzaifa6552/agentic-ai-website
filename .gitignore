@@ -1,0 +1,31 @@
+node_modules/
+.next/
+out/
+dist/
+build/
+coverage/
+playwright-report/
+test-results/
+blob-report/
+.lighthouseci/
+data/*.db
+data/*.db-*
+.env*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+*.tsbuildinfo
+next-env.d.ts
+
+# Local photo backups and temporary files
+product-photo-backup*/
+scratch/
+.scratch-*
+scratch-*.png
+
+# Local archives and Python cache
+*.rar
+*.zip
+__pycache__/
+*.pyc
