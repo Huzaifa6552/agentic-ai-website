@@ -27,6 +27,9 @@ const securityHeaders = [
 ];
 
 const nextConfig: NextConfig = {
+  outputFileTracingIncludes: {
+    '/*': ['./data/store.db'],
+  },
   poweredByHeader: false,
   typedRoutes: true,
   images: {
